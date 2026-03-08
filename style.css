@@ -1,0 +1,114 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#111;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#1c2430;
+color:white;
+}
+
+.logo{
+font-size:18px;
+font-weight:bold;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:30px;
+}
+
+.nav-links li{
+cursor:pointer;
+color:#ccc;
+}
+
+.nav-links .active{
+background:#6edb44;
+padding:5px 12px;
+border-radius:4px;
+color:white;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+background-image: url("myphoto.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+text-align:center;
+color:white;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+position:relative;
+max-width:700px;
+}
+
+.top-text{
+letter-spacing:4px;
+margin-bottom:15px;
+}
+
+h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.description{
+color:#ddd;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+/* BUTTONS */
+
+.buttons{
+display:flex;
+gap:20px;
+justify-content:center;
+}
+
+.btn{
+padding:12px 22px;
+text-decoration:none;
+font-size:14px;
+border-radius:3px;
+}
+
+.green{
+background:#6edb44;
+color:white;
+}
+
+.outline{
+border:2px solid white;
+color:white;
+}
